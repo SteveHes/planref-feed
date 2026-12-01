@@ -1,6 +1,22 @@
 {
-  "updated": "Saturday 28 November 2026, 12:05 (UK) · refreshed every 3 days",
+  "updated": "Monday 30 November 2026, 11:27 (UK) · Roles are taken from employers' own vacancy pages and checked every 3 days. This is not every planning job in the UK, but it gives a good indication of what is available.",
   "jobs": [
+    {
+      "t": "Planning Enforcement Officer",
+      "emp": "Merthyr Tydfil County Borough Council",
+      "loc": "Merthyr Tydfil (office and home working)",
+      "country": "UK",
+      "sal": "£38,510 - £42,123 pro rata, Grade 7 (part-time, 22.2 hours over three days)",
+      "type": "",
+      "disc": "Enforcement",
+      "lvl": "Officer",
+      "url": "https://www.merthyr.gov.uk/resident/jobs-and-training/current-job-vacancies?id=4360",
+      "posted": "2026-11-30",
+      "closing": "2027-01-04",
+      "summary": "Part-time post investigating alleged breaches of planning control, serving notices and preparing evidence for appeals and court. Split between the council's offices and home working.",
+      "src": "Merthyr Tydfil County Borough Council careers",
+      "sector": "public"
+    },
     {
       "t": "Associate Director - Town Planning",
       "emp": "AtkinsRéalis",
@@ -1682,22 +1698,6 @@
       "sector": "public"
     },
     {
-      "t": "Planning Officer",
-      "emp": "Belfast City Council",
-      "loc": "9 Adelaide, Belfast, Northern Ireland",
-      "country": "UK",
-      "sal": "£46,579 - £49,817",
-      "type": "Permanent",
-      "disc": "General",
-      "lvl": "Officer",
-      "url": "https://jobs.belfastcity.gov.uk/vacancies/2414/planning-officer.html",
-      "posted": "2026-11-13",
-      "closing": "2026-11-30",
-      "summary": "Full-time post in Planning & Building Control, sitting in either Development Planning and Policy or Development Management and reporting via a Senior Planning Officer. Covers policy, applications, appeals and enforcement work, plus day-to-day supervision of technical staff.",
-      "src": "Belfast City Council careers",
-      "sector": "public"
-    },
-    {
       "t": "Director - Town Planning",
       "emp": "Stantec",
       "loc": "Birmingham",
@@ -1858,22 +1858,6 @@
       "sector": "private"
     },
     {
-      "t": "Chief Executive",
-      "emp": "Planning Aid Wales",
-      "loc": "Remote (Wales)",
-      "country": "UK",
-      "sal": "£48,000 - £55,000",
-      "type": "Permanent",
-      "disc": "General",
-      "lvl": "Head",
-      "url": "https://planningaidwales.org.uk/vacancy-chief-executive/",
-      "posted": "2026-11-03",
-      "closing": "2026-11-30",
-      "summary": "Leads the planning advice charity, its staff, partnerships and digital services, and represents it nationally.",
-      "src": "Planning Aid Wales",
-      "sector": "private"
-    },
-    {
       "t": "Senior Planner and Urban Designer",
       "emp": "AtkinsRéalis",
       "loc": "Vancouver or Toronto",
@@ -1935,22 +1919,6 @@
       "closing": "",
       "summary": "East Herts is recruiting four principal officers (three for strategic applications, one for the Gilston Area new community) to lead major planning applications from assessment through committee, legal agreements, conditions and appeals. Full time at 37 hours with up to half of working time from home for eligible posts.",
       "src": "East Hertfordshire District Council careers",
-      "sector": "public"
-    },
-    {
-      "t": "Kent Downs National Landscape Head of Planning and Place",
-      "emp": "Kent County Council",
-      "loc": "The Granary, Penstock Hall Farm, Kent",
-      "country": "UK",
-      "sal": "£47,990 - £53,446",
-      "type": "Permanent",
-      "disc": "Environmental",
-      "lvl": "Head",
-      "url": "https://jobsearch.kent.gov.uk/jobs/job/Kent-Downs-National-Landscape-Head-of-Planning-and-Place/15328",
-      "posted": "2026-10-31",
-      "closing": "2026-11-30",
-      "summary": "Co-leads the Kent Downs National Landscape team's planning and place work, advising on local plans and planning applications, giving evidence at examinations and inquiries, and producing guidance to deliver the statutory Management Plan. Full time (37 hours), with part-time applications considered; applications reviewed on a rolling basis.",
-      "src": "Kent County Council careers",
       "sector": "public"
     },
     {
@@ -2416,6 +2384,22 @@
       "summary": "Graduate planning post in Boyer's Midlands office starting September 2027, with support towards RTPI membership.",
       "src": "Boyer careers",
       "sector": "private"
+    },
+    {
+      "t": "Planner / Planning Trainee (Development Plan)",
+      "emp": "Aberdeen City Council",
+      "loc": "Marischal College, Aberdeen",
+      "country": "UK",
+      "sal": "£30,030 - £46,829 (trainee grade rising on RTPI membership)",
+      "type": "Permanent",
+      "disc": "Policy",
+      "lvl": "Graduate",
+      "url": "https://myjobscotland.gov.uk/councils/aberdeen-city-council/jobs/plannerplanning-trainee-development-plan-488876",
+      "posted": "2026-09-15",
+      "closing": "2026-12-03",
+      "summary": "Development Plan team post, open to a planner or to a trainee working towards chartered membership, who would progress up the grade on qualifying.",
+      "src": "myjobscotland",
+      "sector": "public"
     }
   ]
 }
