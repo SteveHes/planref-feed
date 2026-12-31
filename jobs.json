@@ -1,6 +1,38 @@
 {
-  "updated": "Monday 28 December 2026, 14:25 (UK) · Roles are taken from employers' own vacancy pages and checked every 3 days. This is not every planning job in the UK, but it gives a good indication of what is available.",
+  "updated": "Thursday 31 December 2026, 14:25 (UK) · Roles are taken from employers' own vacancy pages and checked every 3 days. This is not every planning job in the UK, but it gives a good indication of what is available.",
   "jobs": [
+    {
+      "t": "Senior / Principal Town Planner",
+      "emp": "Mott MacDonald",
+      "loc": "Manchester, Leeds, Altrincham or Liverpool",
+      "country": "UK",
+      "sal": "",
+      "type": "Permanent",
+      "disc": "Infrastructure",
+      "lvl": "Senior",
+      "url": "https://www.mottmac.com/en/careers/explore-our-careers/senior--principal-town-planner-16342/",
+      "posted": "2026-12-31",
+      "closing": "",
+      "summary": "Senior or Principal Town Planner in Mott MacDonald's water-sector planning team, leading planning applications and consents work across TCPA, DCO and TWAO regimes.",
+      "src": "Mott MacDonald careers",
+      "sector": "private"
+    },
+    {
+      "t": "Principal Planner",
+      "emp": "Arrow Planning",
+      "loc": "Buckinghamshire",
+      "country": "UK",
+      "sal": "",
+      "type": "",
+      "disc": "General",
+      "lvl": "Principal",
+      "url": "https://arrowplanning.co.uk/our-team/careers/",
+      "posted": "2026-12-31",
+      "closing": "",
+      "summary": "Principal Planner post with Arrow Planning in Buckinghamshire, aimed at planners with roughly five to ten years' experience who are chartered or working towards MRTPI.",
+      "src": "Arrow Planning careers",
+      "sector": "private"
+    },
     {
       "t": "Planning Assistant",
       "emp": "MKA Planning",
@@ -274,22 +306,6 @@
       "sector": "public"
     },
     {
-      "t": "Cities Planning & Design - Graduate",
-      "emp": "Arup",
-      "loc": "Milan, Italy",
-      "country": "Italy",
-      "sal": "",
-      "type": "",
-      "disc": "International",
-      "lvl": "Graduate",
-      "url": "https://jobs.arup.com/jobs/cities-planning-design-graduate-37959",
-      "posted": "2026-12-19",
-      "closing": "",
-      "summary": "Graduate post in Arup's Milan office supporting planning applications and strategic planning documents, with structured training and mentoring.",
-      "src": "Arup careers",
-      "sector": "private"
-    },
-    {
       "t": "Apprenticeship Level 4 - Town Planning - London",
       "emp": "Arup",
       "loc": "London",
@@ -335,6 +351,22 @@
       "closing": "2027-01-15",
       "summary": "Technician post supporting the planning and building control service in the Allerdale area. Hours and contract type are not shown on the listing.",
       "src": "Cumberland Council careers",
+      "sector": "public"
+    },
+    {
+      "t": "Lead Strategic Planner",
+      "emp": "Oxfordshire County Council",
+      "loc": "County Hall, Oxford",
+      "country": "UK",
+      "sal": "£51,928 - £55,224 per year, 37 hours",
+      "type": "Permanent",
+      "disc": "Policy",
+      "lvl": "Principal",
+      "url": "https://careers.oxfordshire.gov.uk/jobs/job/Lead-Strategic-Planner/2520",
+      "posted": "2026-12-17",
+      "closing": "2027-01-16",
+      "summary": "Leads the county council's strategic planning input, including responses to local plan consultations, strategic sites and major developments, within the Place Shaping service. Hybrid working is offered.",
+      "src": "Oxfordshire County Council careers",
       "sector": "public"
     },
     {
@@ -1135,22 +1167,6 @@
       "closing": "",
       "summary": "Graduate intake role covering planning research, applications and appeals. An RTPI-accredited degree is required; recruitment is ongoing.",
       "src": "Stantec careers",
-      "sector": "private"
-    },
-    {
-      "t": "Associate Director - Planning Policy Leader North",
-      "emp": "Arup",
-      "loc": "Manchester (or Leeds, Liverpool, Newcastle, Sheffield; hybrid)",
-      "country": "UK",
-      "sal": "",
-      "type": "",
-      "disc": "Policy",
-      "lvl": "Director",
-      "url": "https://jobs.arup.com/jobs/associate-director-planning-policy-leader-north-37657",
-      "posted": "2026-12-01",
-      "closing": "",
-      "summary": "Leads the firm's planning policy and spatial strategy work across its northern offices, including team leadership and bidding. MRTPI and local plan evidence experience are required.",
-      "src": "Arup careers",
       "sector": "private"
     },
     {
@@ -2432,38 +2448,6 @@
       "summary": "Leads the Midlands planning team, advising on and securing consents for infrastructure and development projects.",
       "src": "Mott MacDonald careers",
       "sector": "private"
-    },
-    {
-      "t": "Principal Planning Officer - Strategic Applications Team and Gilston Area Team",
-      "emp": "East Hertfordshire District Council",
-      "loc": "Hertford",
-      "country": "UK",
-      "sal": "£46,282 - £55,977 (inclusive of local weighting) plus £3,500 market supplement",
-      "type": "Permanent",
-      "disc": "Development Management",
-      "lvl": "Principal",
-      "url": "https://eastherts.tribepad-gro.com/members/modules/job/detail.php?record=178",
-      "posted": "2026-10-31",
-      "closing": "",
-      "summary": "East Herts is recruiting four principal officers (three for strategic applications, one for the Gilston Area new community) to lead major planning applications from assessment through committee, legal agreements, conditions and appeals. Full time at 37 hours with up to half of working time from home for eligible posts.",
-      "src": "East Hertfordshire District Council careers",
-      "sector": "public"
-    },
-    {
-      "t": "Senior Planning Project Officer (Compliance and Community Engagement)",
-      "emp": "East Hertfordshire District Council",
-      "loc": "Hertford",
-      "country": "UK",
-      "sal": "£42,876 - £46,282 (inclusive of local weighting, pro rata)",
-      "type": "Permanent",
-      "disc": "Infrastructure",
-      "lvl": "Senior",
-      "url": "https://eastherts.tribepad-gro.com/members/modules/job/detail.php?record=172",
-      "posted": "2026-10-31",
-      "closing": "",
-      "summary": "Full-time post monitoring delivery of the planned Gilston Area new community, checking that approved schemes and legal-agreement obligations, including infrastructure, are delivered on time. It also involves keeping local communities and stakeholders informed and reporting to committees.",
-      "src": "East Hertfordshire District Council careers",
-      "sector": "public"
     }
   ]
 }
