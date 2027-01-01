@@ -1,6 +1,38 @@
 {
-  "updated": "Thursday 31 December 2026, 14:25 (UK) · Roles are taken from employers' own vacancy pages and checked every 3 days. This is not every planning job in the UK, but it gives a good indication of what is available.",
+  "updated": "Friday 1 January 2027, 14:24 (UK) · Roles are taken from employers' own vacancy pages and checked every 3 days. This is not every planning job in the UK, but it gives a good indication of what is available.",
   "jobs": [
+    {
+      "t": "Planning Consultant – Essex",
+      "emp": "Smart Planning",
+      "loc": "Battlesbridge, Essex",
+      "country": "UK",
+      "sal": "Depending on experience and ability",
+      "type": "",
+      "disc": "General",
+      "lvl": "",
+      "url": "https://www.smartplanning.co.uk/careers/",
+      "posted": "2027-01-01",
+      "closing": "",
+      "summary": "Planning consultant role with Smart Planning, an Essex town planning consultancy. The careers page lists it as its one current vacancy, with no closing date given.",
+      "src": "Smart Planning careers",
+      "sector": "private"
+    },
+    {
+      "t": "Director / Associate Director",
+      "emp": "DPDS Consulting Group",
+      "loc": "Old Town, Swindon",
+      "country": "UK",
+      "sal": "",
+      "type": "",
+      "disc": "General",
+      "lvl": "Director",
+      "url": "https://www.dpds.co.uk/careers-with-dpds-architecture-and-planning/",
+      "posted": "2027-01-01",
+      "closing": "",
+      "summary": "Senior town planner post at DPDS in Swindon advising clients on planning matters, managing junior staff and developing new business. Full membership of the RTPI (or RICS) is required.",
+      "src": "DPDS Consulting Group careers",
+      "sector": "private"
+    },
     {
       "t": "Senior / Principal Town Planner",
       "emp": "Mott MacDonald",
@@ -32,6 +64,38 @@
       "summary": "Principal Planner post with Arrow Planning in Buckinghamshire, aimed at planners with roughly five to ten years' experience who are chartered or working towards MRTPI.",
       "src": "Arrow Planning careers",
       "sector": "private"
+    },
+    {
+      "t": "Senior Planning Officer (Southern and Western Majors, fixed term)",
+      "emp": "Dorset Council",
+      "loc": "Dorchester, Dorset (hybrid)",
+      "country": "UK",
+      "sal": "£40,444 - £46,579, full time 37 hours (part time considered), fixed term to 1 October 2027",
+      "type": "Fixed-term",
+      "disc": "Development Management",
+      "lvl": "Senior",
+      "url": "https://www.jobs.dorsetcouncil.gov.uk/vacancies/37437/senior-planning-officer.html",
+      "posted": "2026-12-28",
+      "closing": "2027-01-24",
+      "summary": "Fixed-term senior officer in the southern and western majors team covering Weymouth, Portland and Chickerell, dealing with major and complex minor applications and planning obligations. Hybrid, with at least one in-person day a week in Dorchester.",
+      "src": "Dorset Council careers",
+      "sector": "public"
+    },
+    {
+      "t": "Senior Planning Officer (Fast Track, Southern and Western)",
+      "emp": "Dorset Council",
+      "loc": "Dorchester, Dorset (hybrid)",
+      "country": "UK",
+      "sal": "£40,444 - £46,579, full time 37 hours (part time considered)",
+      "type": "Permanent",
+      "disc": "Development Management",
+      "lvl": "Senior",
+      "url": "https://www.jobs.dorsetcouncil.gov.uk/vacancies/37438/senior-planning-officer.html",
+      "posted": "2026-12-28",
+      "closing": "2027-01-24",
+      "summary": "Senior case officer in the fast-track development management teams for the southern and western committee area, handling complex minor and some smaller major applications and presenting to committee. Hybrid, with at least one in-person day a week in Dorchester.",
+      "src": "Dorset Council careers",
+      "sector": "public"
     },
     {
       "t": "Planning Assistant",
@@ -416,6 +480,22 @@
       "summary": "Part-time post checking that planning permissions, conditions and section 106 agreements are complied with, investigating breaches and keeping compliance records. Works with developers and reports to senior managers and committees; hybrid working offered.",
       "src": "North Hertfordshire District Council careers",
       "sector": "public"
+    },
+    {
+      "t": "Senior Town Planner",
+      "emp": "Mott MacDonald",
+      "loc": "Bristol or Cardiff",
+      "country": "UK",
+      "sal": "",
+      "type": "Permanent",
+      "disc": "Infrastructure",
+      "lvl": "Senior",
+      "url": "https://www.mottmac.com/en-us/careers/explore-our-careers/senior-town-planner-16341/",
+      "posted": "2026-12-16",
+      "closing": "",
+      "summary": "Senior Town Planner in Mott MacDonald's planning team supporting planning and consent work on major infrastructure in Wales and South West England. Chartered RTPI membership is required.",
+      "src": "Mott MacDonald careers",
+      "sector": "private"
     },
     {
       "t": "Senior Planning Consultant",
@@ -2367,22 +2447,6 @@
       "closing": "",
       "summary": "Associate-level planner in the Midlands planning team, advising clients on urban extensions, logistics and town centre regeneration schemes.",
       "src": "Savills careers",
-      "sector": "private"
-    },
-    {
-      "t": "Town Planning Team Leader",
-      "emp": "Mott MacDonald",
-      "loc": "Birmingham",
-      "country": "United Kingdom",
-      "sal": "",
-      "type": "Permanent",
-      "disc": "Infrastructure",
-      "lvl": "Manager",
-      "url": "https://apply.mottmac.com/job/Birmingham-Town-Planning-Team-Leader/1368178957/",
-      "posted": "2026-11-01",
-      "closing": "",
-      "summary": "Leads the Midlands planning team, advising on and securing consents for infrastructure and development projects.",
-      "src": "Mott MacDonald careers",
       "sector": "private"
     }
   ]
